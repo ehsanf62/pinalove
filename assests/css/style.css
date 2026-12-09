@@ -9,21 +9,26 @@ html,body{
     width: 100%;
     height: 100%;
 }
-body {
-    min-height: 100vh;
-    background-color: #211326;
-
-    background-image: url("./../img/Romantic Neon Hearts at Sunset.png");
-    background-position: center center;
-    background-repeat: no-repeat;
-    background-size: 100% 100%;
+p{
+    margin: 0px !important;
 }
+
 header nav{
     
     background-color: rgba(0, 0, 0, 0.25);
 }
 header nav a{
     color:white !important;
+}
+main{
+    min-height: 80vh;
+}
+.wrapper{
+     min-height: 100vh;
+    background-image: url("./../img/Romantic\ Neon\ Hearts\ at\ Sunset.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
 }
 main .login-form{
     width: 66vh;
@@ -39,10 +44,32 @@ main .login-form .rounded-level{
     align-items: center;
     width: 5vh;
     height: 5vh;
-    background-color: #FF1493;
-    color: white;
+    border: #FF1493 1px solid;
     
 }
-main .login-form .login-level{
-    width: 1vh;
+.bg-pink{
+    background-color: #FF1493;
+
+}
+main .login-form .verfaction-text{
+    width:7vh ;
+}
+main .login-form .love-picture{
+    height: 10vh;
+    width: 20vh;
+    
+}
+main .login-form .love-picture img{
+    height: 100%;
+    width: 100%;
+    object-position: center;
+    object-fit: cover;   
+}
+main .login-form p{
+    opacity: 0.6;
+}
+main .login-form .back-email{
+    color:#FF1493;
+    font-weight: 500;
+    cursor: pointer;
 }

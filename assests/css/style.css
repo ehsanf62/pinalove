@@ -65,6 +65,12 @@ main .login-form .love-picture img{
     object-position: center;
     object-fit: cover;   
 }
+main .login-form .love-symbol-container{
+    bottom:1px;
+    right:0px;
+    width:25px;
+    height:25px ;
+} 
 main .login-form p{
     opacity: 0.6;
 }
@@ -72,4 +78,7 @@ main .login-form .back-email{
     color:#FF1493;
     font-weight: 500;
     cursor: pointer;
+}
+.text-pink{
+    color:#FF1493;
 }

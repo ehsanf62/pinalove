@@ -79,16 +79,7 @@
           <label for="email" class="form-label">Email address</label>
         <input type="email" class="email form-control" id="email">
         </div>
-        <div class="d-none">
-          <label class="form-label w-100 text-center">Verifaction Code</label>
-          <div class="d-flex w-100 gap-2 align-items-center justify-content-center">
-        <input type="text" class="verfaction-text form-control" id="verfaction-text">
-        <input type="text" class="verfaction-text form-control" id="verfaction-text">
-        <input type="text" class="verfaction-text form-control" id="verfaction-text">
-        <input type="text" class="verfaction-text form-control" id="verfaction-text">
-          </div>
-       
-        </div>      
+            
          <div class="w-100">
           <button class="submit-btn btn text-white w-100 d-flex justify-content-center align-items-center gap-2" type="submit">
             <span>Send Code</span>
@@ -96,12 +87,57 @@
 
           </button>
         </div>
-        <div class="w-100 d-flex align-items-center justify-content-center">
-          <span class="verfaction-timer text-pink fw-bold">verfaction time</span>   
+       
+        
+
+      </form>
+      <form action="" class="verifaction-form d-flex bg-white  p-4 d-flex gap-2 flex-column rounded-1 d-none">
+        <h2 class="text-center w-100">PinLove Login</h2>
+        <img src="./assests/img/Glossy Pink Heart Icon.png" class=" w-25 mx-auto" alt="">
+          <div class=" d-flex gap-4 justify-content-between fs-7 ">
+
+          <div class=" login-level-1 d-flex flex-row p-1 gap-1 ">
+            <span class="login-level-lable rounded-level bg-pink text-white"><i class="bi bi-check-lg"></i></span>
+            <span>-</span>
+            <span>Enter your</span>
           </div>
-        <div class="w-100 d-flex align-items-center justify-content-center d-none">
-          <span class="back-email"><i class="bi bi-arrow-left"></i> Back to Email</span>   
+          <div class=" login-level-2 d-flex flex-row p-1 gap-1">
+            <span class="login-level-lable2 rounded-level bg-pink text-white">2</span>
+            <span>-</span>
+            <span>Enter Password</span>
           </div>
+        </div>
+         <div class="d-flex flex-column align-items-center gap-1 ">
+          <div class="love-picture overflow-hidden position-relative">
+            <img src="./assests/img/Pastel Pink Envelope on White.png" alt="">
+            <span class="verfaction-code-container position-absolute bg-pink d-flex justify-content-center align-items-center text-white w-auto p-2 rounded-75">
+              1234
+            </span>
+          </div>
+          <h2 class="verifaction-title">Enter Verifaction Code</h2>
+          <p>We sent 5 digital code</p>
+          <p class="email-discription">to your email adress</p>
+        </div>
+        <div>
+          <label class="form-label">Verifaction Code</label>
+         <div class="d-flex gap-4">
+        <input type="text" class="verifaction form-control">
+        <input type="text" class="verifaction form-control">
+        <input type="text" class="verifaction form-control">
+        <input type="text" class="verifaction form-control">
+        <input type="text" class="verifaction form-control">
+         </div>
+        </div>
+            
+         <div class="w-100">
+          <button class="submit-btn btn text-white w-100 d-flex justify-content-center align-items-center gap-2" type="submit">
+            <span>Send Code</span>
+            <i class="bi bi-send"></i>
+
+          </button>
+        </div>
+       
+        
 
       </form>
     </main>

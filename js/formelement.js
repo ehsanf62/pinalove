@@ -1,9 +1,13 @@
-const emailElement = document.querySelector(".email");
-const verfactionText = document.querySelector(".verfaction-text") 
-const loginForm = document.querySelector(".login-form");
-const formElement={
-emailElement,
-verfactionText,
-loginForm
+const emailElementText = document.querySelector(".email"); 
+const emailFormElement = document.querySelector(".email-form-element");
+const verifactionFormEl = document.querySelector(".verifaction-form");
+const verifactionElementText = document.querySelectorAll("verifaction")
+const emailFormElementtObj={
+    emailElementText,
+    emailFormElement
 }
-export {formElement}
+const formVerfactionObj={
+    verifactionFormEl,
+    verifactionElementText
+}
+export {emailFormElementtObj,formVerfactionObj}

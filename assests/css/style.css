@@ -30,15 +30,15 @@ main{
     background-position: center;
     background-repeat: no-repeat;
 }
-main .login-form ,main .verifaction-form{
+main .email-form-element ,main .verifaction-form{
     width: 66vh;
 }
-main .login-form button,
+main .email-form-element button,
 main .verifaction-form button{
     background-color: rgb(223, 62, 89);
     
 }
-main .login-form .rounded-level,
+main .email-form-element .rounded-level,
 main .verifaction-form .rounded-level{
     display: flex;
     justify-content: center;
@@ -53,30 +53,30 @@ main .verifaction-form .rounded-level{
     background-color: #FF1493;
 
 }
-main .login-form .verfaction-text{
+main .email-form-element .verfaction-text{
     width:7vh ;
 }
-main .login-form .love-picture , main .verifaction-form .love-picture {
+main .email-form-element .love-picture , main .verifaction-form .love-picture {
     height: 10vh;
     width: 20vh;
     
 }
-main .login-form .love-picture img,main .verifaction-form img{
+main .email-form-element .love-picture img,main .verifaction-form img{
     height: 100%;
     width: 100%;
     object-position: center;
     object-fit: cover;   
 }
-main .login-form .love-symbol-container,main .verifaction-form .verfaction-code-container{
+main .email-form-element .love-symbol-container,main .verifaction-form .verfaction-code-container{
     bottom:1px;
     right:0px;
     width:25px;
     height:25px ;
 } 
-main .login-form p{
+main .email-form-element p{
     opacity: 0.6;
 }
-main .login-form .back-email{
+main .email-form-element .back-email{
     color:#FF1493;
     font-weight: 500;
     cursor: pointer;
@@ -84,10 +84,10 @@ main .login-form .back-email{
 main .verifaction-form .verfaction-code-container{
  border-radius: 8px;
 }
-main .login-form .login-title,main .verifaction-form .verifaction-title{
+main .email-form-element .login-title,main .verifaction-form .verifaction-title{
  font-weight: 400;
 }
-main .login-form .email-address{
+main .email-form-element .email-address{
     font-weight: bold;
 }
 main .verifaction-form .email-discription{

@@ -1,19 +1,37 @@
 "use strict"
-import { formElement  } from "./formelement.js";
-const {
-emailElement,
-verfactionText,
-loginForm
-} = formElement;
+import { emailFormElementtObj  , formVerfactionObj} from "./formelement.js";
+
 let loginStatus=0;
-loginForm.addEventListener("submit",async(e)=>{
-    e.preventDefault();
- console.log("dsada",loginStatus,emailElement,verfactionText,loginForm);
+
+const formOperation =(elementAdd,elementRmove)=>{
+    console.log(elementAdd);
+    const className="d-none"
+    elementAdd.classList.add(className);
+    elementRmove.classList.remove(className);
+
+}
+
+const {
+    emailElementText,
+    emailFormElement
+} = emailFormElementtObj;
+
+const {
+    verifactionFormEl,
+    verifactionElementText
+} = formVerfactionObj;
+
+
+emailFormElement.addEventListener("submit",async(e)=>{
     
-    if (loginStatus==0){
-        loginStatus++;
-    }else{
-        loginStatus=0;
+    e.preventDefault();
+
+    
+    try {
+        const res
+        
+    } catch (error) {
+        
     }
-    console.log("dsada",loginStatus,emailElement,verfactionText,loginForm);
+    
 })
